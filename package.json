@@ -1,0 +1,18 @@
+{
+  "name": "eniola-akindipe-portfolio",
+  "version": "1.0.0",
+  "description": "Eniola Akindipe — AI Evaluation & Data Annotation Specialist Portfolio",
+  "private": true,
+  "scripts": {
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Bosskandy1/eniola-akindipe-portfolio.git"
+  },
+  "author": "Eniola Akindipe",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
