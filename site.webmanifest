@@ -1,0 +1,17 @@
+{
+  "name": "Eniola Akindipe \u2014 Portfolio",
+  "short_name": "Eniola Akindipe",
+  "description": "AI Evaluation Specialist, Data Annotation Specialist & Junior AI Engineer focused on LLM evaluation, RLHF and dataset quality.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e14",
+  "theme_color": "#0a0e14",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

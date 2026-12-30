@@ -16,9 +16,21 @@ Portfolio website for **Eniola Akindipe**, an AI Evaluation Specialist, Data Ann
 - AI Rater & Model Evaluator at Turing (September 2026–present)
 - Open-source contributions across Stellar/Soroban projects in TypeScript and Python
 
+## Tech stack
+
+- **HTML5** — semantic page structure, SEO/social metadata, and JSON-LD structured data
+- **CSS3** — responsive layout, motion design, print styles, and reduced-motion support
+- **JavaScript** — repository search/filtering, copy-email, scroll progress, active-section navigation, count-up statistics, evaluation-card cycling, and the hero canvas animation
+- **JSON / XML / SVG** — web app manifest, Vercel configuration, sitemap, and site icon
+
 ## What's inside
 
-- `index.html` — the complete portfolio page (experience, skills, featured contributions, and a searchable index of GitHub contribution workspaces)
+- `index.html` — semantic portfolio page: experience, skills, featured contributions, and GitHub index shell
+- `assets/css/styles.css` — complete responsive design system and motion styles
+- `assets/js/repositories.js` — data for the searchable GitHub contribution-workspace index
+- `assets/js/main.js` — portfolio interactions and animations
+- `site.webmanifest`, `robots.txt`, `sitemap.xml` — install/SEO metadata
+- `vercel.json` — clean URLs, security headers, and asset caching
 - `resume.pdf` — downloadable résumé
 - `og-image.jpg` — social preview image
 - `favicon.svg` — site icon
